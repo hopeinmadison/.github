@@ -8,6 +8,6 @@
 The archive is at <https://hopeinmadison.github.io/sermons/>: every sermon with a full transcript,
 a summary, topics and the Scripture it refers to, all searchable.
 
-It is built with the free [Sermon Indexer](https://github.com/solafide-dev/sermon-index)
+It is built with the free [Sermon Kit](https://github.com/solafide-dev/sermon-kit)
 from solafide.dev. Questions or corrections: open an issue on
 [the sermons repository](https://github.com/hopeinmadison/sermons/issues).
